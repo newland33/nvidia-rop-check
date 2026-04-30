@@ -36,8 +36,12 @@ ROP operations factor: 8
 ROP operations count: 176
 ```
 
+## Expected ROP Values (by GPU model)
+
+*Hinweis: Die folgenden Werte geben die tatsächlich im Endprodukt aktiven ROPs wieder. Das volle GA102‑Die (maximale Konfiguration) bietet zwar 112 ROPs, jedoch deaktivieren beschnittene Varianten wie die RTX 3090 (GA102‑300) bestimmte Einheiten – daher liegt der produktreale Wert unterhalb des theoretischen Maximums.*
+
 | GPU | Expected ROPs |
-|-----|--------------|
+|-----|---------------|
 | RTX 5090 | 176 |
 | RTX 4090 | 176 |
 | RTX 4080 Super | 112 |
@@ -45,6 +49,8 @@ ROP operations count: 176
 | RTX 4070 Ti Super | 80 |
 | RTX 4070 Ti | 80 |
 | RTX 3090 | 82 |
+| RTX 3080 Ti | 112 |
+| RTX 3080 | 96 |
 
 If your card reports fewer ROPs than expected, contact NVIDIA for a replacement.
 
